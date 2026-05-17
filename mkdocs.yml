@@ -1,0 +1,14 @@
+site_name: Apunts d'Anglés ESO
+
+theme:
+  name: mkdocs
+
+nav:
+  - Inici: index.md
+  - Present Simple: present-simple.md
+  - Past Simple: past-simple.md
+  - Future: future.md
+  - Verbs irregulars: irregular-verbs.md
+  - Vocabulary: vocabulary.md
+  - Speaking: speaking.md
+  - Writing: writing.md

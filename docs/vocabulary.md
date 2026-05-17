@@ -1,0 +1,5 @@
+# Vocabulary
+
+- Teacher
+- Student
+- Computer
